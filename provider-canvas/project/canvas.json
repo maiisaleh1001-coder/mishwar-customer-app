@@ -60,6 +60,13 @@
                                                      "x":  0,
                                                      "y":  1200
                                                  },
+                   "P11e-Personal-Info-Errors.dc.html":  {
+                                                     "h":  1900,
+                                                     "title":  "P-11e · الخطوة 1 · فيه خانات تحتاج تعديل",
+                                                     "w":  390,
+                                                     "x":  3600,
+                                                     "y":  1200
+                                                 },
                    "P110-Chat.dc.html":  {
                                              "h":  844,
                                              "title":  "P-110 · المحادثة",
@@ -959,6 +966,7 @@
                   "P04-OTP.dc.html",
                   "P05-Create-Account.dc.html",
                   "P11-Personal-Info.dc.html",
+                  "P11e-Personal-Info-Errors.dc.html",
                   "P13-Service-Ride.dc.html",
                   "P14-Service-Parcel.dc.html",
                   "P14a-Add-Area.dc.html",
